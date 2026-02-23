@@ -1,0 +1,287 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\constraction\\Constraction_DT\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E85F6489-8521-41A8-9BAE-D17CFB4EEE7A}|Constraction_DT\\Constraction_DT.csproj|d:\\constraction\\constraction_dt\\constraction_dt\\windows\\reductemployeewindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E85F6489-8521-41A8-9BAE-D17CFB4EEE7A}|Constraction_DT\\Constraction_DT.csproj|solutionrelative:constraction_dt\\windows\\reductemployeewindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E85F6489-8521-41A8-9BAE-D17CFB4EEE7A}|Constraction_DT\\Constraction_DT.csproj|d:\\constraction\\constraction_dt\\constraction_dt\\windows\\reductemployeewindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E85F6489-8521-41A8-9BAE-D17CFB4EEE7A}|Constraction_DT\\Constraction_DT.csproj|solutionrelative:constraction_dt\\windows\\reductemployeewindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E85F6489-8521-41A8-9BAE-D17CFB4EEE7A}|Constraction_DT\\Constraction_DT.csproj|d:\\constraction\\constraction_dt\\constraction_dt\\windows\\employeeadminwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E85F6489-8521-41A8-9BAE-D17CFB4EEE7A}|Constraction_DT\\Constraction_DT.csproj|solutionrelative:constraction_dt\\windows\\employeeadminwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E85F6489-8521-41A8-9BAE-D17CFB4EEE7A}|Constraction_DT\\Constraction_DT.csproj|d:\\constraction\\constraction_dt\\constraction_dt\\windows\\employeeadminwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E85F6489-8521-41A8-9BAE-D17CFB4EEE7A}|Constraction_DT\\Constraction_DT.csproj|solutionrelative:constraction_dt\\windows\\employeeadminwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E85F6489-8521-41A8-9BAE-D17CFB4EEE7A}|Constraction_DT\\Constraction_DT.csproj|d:\\constraction\\constraction_dt\\constraction_dt\\windows\\entrywindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E85F6489-8521-41A8-9BAE-D17CFB4EEE7A}|Constraction_DT\\Constraction_DT.csproj|solutionrelative:constraction_dt\\windows\\entrywindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E85F6489-8521-41A8-9BAE-D17CFB4EEE7A}|Constraction_DT\\Constraction_DT.csproj|d:\\constraction\\constraction_dt\\constraction_dt\\windows\\adminwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E85F6489-8521-41A8-9BAE-D17CFB4EEE7A}|Constraction_DT\\Constraction_DT.csproj|solutionrelative:constraction_dt\\windows\\adminwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E85F6489-8521-41A8-9BAE-D17CFB4EEE7A}|Constraction_DT\\Constraction_DT.csproj|d:\\constraction\\constraction_dt\\constraction_dt\\pages\\servicepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E85F6489-8521-41A8-9BAE-D17CFB4EEE7A}|Constraction_DT\\Constraction_DT.csproj|solutionrelative:constraction_dt\\pages\\servicepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E85F6489-8521-41A8-9BAE-D17CFB4EEE7A}|Constraction_DT\\Constraction_DT.csproj|d:\\constraction\\constraction_dt\\constraction_dt\\pages\\aboutpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E85F6489-8521-41A8-9BAE-D17CFB4EEE7A}|Constraction_DT\\Constraction_DT.csproj|solutionrelative:constraction_dt\\pages\\aboutpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E85F6489-8521-41A8-9BAE-D17CFB4EEE7A}|Constraction_DT\\Constraction_DT.csproj|d:\\constraction\\constraction_dt\\constraction_dt\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E85F6489-8521-41A8-9BAE-D17CFB4EEE7A}|Constraction_DT\\Constraction_DT.csproj|solutionrelative:constraction_dt\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E85F6489-8521-41A8-9BAE-D17CFB4EEE7A}|Constraction_DT\\Constraction_DT.csproj|D:\\constraction\\Constraction_DT\\constraction_dt\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E85F6489-8521-41A8-9BAE-D17CFB4EEE7A}|Constraction_DT\\Constraction_DT.csproj|solutionrelative:constraction_dt\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E85F6489-8521-41A8-9BAE-D17CFB4EEE7A}|Constraction_DT\\Constraction_DT.csproj|d:\\constraction\\constraction_dt\\constraction_dt\\windows\\adminwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E85F6489-8521-41A8-9BAE-D17CFB4EEE7A}|Constraction_DT\\Constraction_DT.csproj|solutionrelative:constraction_dt\\windows\\adminwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E85F6489-8521-41A8-9BAE-D17CFB4EEE7A}|Constraction_DT\\Constraction_DT.csproj|d:\\constraction\\constraction_dt\\constraction_dt\\windows\\entrywindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E85F6489-8521-41A8-9BAE-D17CFB4EEE7A}|Constraction_DT\\Constraction_DT.csproj|solutionrelative:constraction_dt\\windows\\entrywindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E85F6489-8521-41A8-9BAE-D17CFB4EEE7A}|Constraction_DT\\Constraction_DT.csproj|d:\\constraction\\constraction_dt\\constraction_dt\\windows\\clientwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E85F6489-8521-41A8-9BAE-D17CFB4EEE7A}|Constraction_DT\\Constraction_DT.csproj|solutionrelative:constraction_dt\\windows\\clientwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E85F6489-8521-41A8-9BAE-D17CFB4EEE7A}|Constraction_DT\\Constraction_DT.csproj|d:\\constraction\\constraction_dt\\constraction_dt\\pages\\aboutpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E85F6489-8521-41A8-9BAE-D17CFB4EEE7A}|Constraction_DT\\Constraction_DT.csproj|solutionrelative:constraction_dt\\pages\\aboutpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E85F6489-8521-41A8-9BAE-D17CFB4EEE7A}|Constraction_DT\\Constraction_DT.csproj|D:\\constraction\\Constraction_DT\\constraction_dt\\pages\\servicepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E85F6489-8521-41A8-9BAE-D17CFB4EEE7A}|Constraction_DT\\Constraction_DT.csproj|solutionrelative:constraction_dt\\pages\\servicepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ReductEmployeeWindow.xaml.cs",
+              "DocumentMoniker": "D:\\constraction\\Constraction_DT\\Constraction_DT\\Windows\\ReductEmployeeWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Constraction_DT\\Windows\\ReductEmployeeWindow.xaml.cs",
+              "ToolTip": "D:\\constraction\\Constraction_DT\\Constraction_DT\\Windows\\ReductEmployeeWindow.xaml.cs",
+              "RelativeToolTip": "Constraction_DT\\Windows\\ReductEmployeeWindow.xaml.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAYwB0AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T13:20:58.777Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ReductEmployeeWindow.xaml",
+              "DocumentMoniker": "D:\\constraction\\Constraction_DT\\Constraction_DT\\Windows\\ReductEmployeeWindow.xaml",
+              "RelativeDocumentMoniker": "Constraction_DT\\Windows\\ReductEmployeeWindow.xaml",
+              "ToolTip": "D:\\constraction\\Constraction_DT\\Constraction_DT\\Windows\\ReductEmployeeWindow.xaml",
+              "RelativeToolTip": "Constraction_DT\\Windows\\ReductEmployeeWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-20T13:19:42.013Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EmployeeAdminWindow.xaml.cs",
+              "DocumentMoniker": "D:\\constraction\\Constraction_DT\\Constraction_DT\\Windows\\EmployeeAdminWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Constraction_DT\\Windows\\EmployeeAdminWindow.xaml.cs",
+              "ToolTip": "D:\\constraction\\Constraction_DT\\Constraction_DT\\Windows\\EmployeeAdminWindow.xaml.cs",
+              "RelativeToolTip": "Constraction_DT\\Windows\\EmployeeAdminWindow.xaml.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAIAwwCEAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T13:14:49.974Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ServicePage.xaml.cs",
+              "DocumentMoniker": "D:\\constraction\\Constraction_DT\\Constraction_DT\\Pages\\ServicePage.xaml.cs",
+              "RelativeDocumentMoniker": "Constraction_DT\\Pages\\ServicePage.xaml.cs",
+              "ToolTip": "D:\\constraction\\Constraction_DT\\Constraction_DT\\Pages\\ServicePage.xaml.cs",
+              "RelativeToolTip": "Constraction_DT\\Pages\\ServicePage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T13:14:42.577Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AboutPage.xaml.cs",
+              "DocumentMoniker": "D:\\constraction\\Constraction_DT\\Constraction_DT\\Pages\\AboutPage.xaml.cs",
+              "RelativeDocumentMoniker": "Constraction_DT\\Pages\\AboutPage.xaml.cs",
+              "ToolTip": "D:\\constraction\\Constraction_DT\\Constraction_DT\\Pages\\AboutPage.xaml.cs",
+              "RelativeToolTip": "Constraction_DT\\Pages\\AboutPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T13:14:39.556Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "D:\\constraction\\Constraction_DT\\Constraction_DT\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Constraction_DT\\MainWindow.xaml.cs",
+              "ToolTip": "D:\\constraction\\Constraction_DT\\Constraction_DT\\MainWindow.xaml.cs",
+              "RelativeToolTip": "Constraction_DT\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAACEAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T13:13:54.457Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Windows\\AdminWindow.xaml.cs",
+              "DocumentMoniker": "D:\\constraction\\Constraction_DT\\Constraction_DT\\Windows\\AdminWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Constraction_DT\\Windows\\AdminWindow.xaml.cs",
+              "ToolTip": "D:\\constraction\\Constraction_DT\\Constraction_DT\\Windows\\AdminWindow.xaml.cs",
+              "RelativeToolTip": "Constraction_DT\\Windows\\AdminWindow.xaml.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAEwCMAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T13:01:02.266Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ClientWindow.xaml",
+              "DocumentMoniker": "D:\\constraction\\Constraction_DT\\Constraction_DT\\Windows\\ClientWindow.xaml",
+              "RelativeDocumentMoniker": "Constraction_DT\\Windows\\ClientWindow.xaml",
+              "ToolTip": "D:\\constraction\\Constraction_DT\\Constraction_DT\\Windows\\ClientWindow.xaml",
+              "RelativeToolTip": "Constraction_DT\\Windows\\ClientWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-20T12:42:41.238Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AdminWindow.xaml",
+              "DocumentMoniker": "D:\\constraction\\Constraction_DT\\Constraction_DT\\Windows\\AdminWindow.xaml",
+              "RelativeDocumentMoniker": "Constraction_DT\\Windows\\AdminWindow.xaml",
+              "ToolTip": "D:\\constraction\\Constraction_DT\\Constraction_DT\\Windows\\AdminWindow.xaml",
+              "RelativeToolTip": "Constraction_DT\\Windows\\AdminWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-20T12:36:48.237Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "EntryWindow.xaml.cs",
+              "DocumentMoniker": "D:\\constraction\\Constraction_DT\\Constraction_DT\\Windows\\EntryWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Constraction_DT\\Windows\\EntryWindow.xaml.cs",
+              "ToolTip": "D:\\constraction\\Constraction_DT\\Constraction_DT\\Windows\\EntryWindow.xaml.cs",
+              "RelativeToolTip": "Constraction_DT\\Windows\\EntryWindow.xaml.cs",
+              "ViewState": "AgIAAFYAAAAAAAAAAAAjwFoAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T12:26:43.888Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EntryWindow.xaml",
+              "DocumentMoniker": "D:\\constraction\\Constraction_DT\\Constraction_DT\\Windows\\EntryWindow.xaml",
+              "RelativeDocumentMoniker": "Constraction_DT\\Windows\\EntryWindow.xaml",
+              "ToolTip": "D:\\constraction\\Constraction_DT\\Constraction_DT\\Windows\\EntryWindow.xaml",
+              "RelativeToolTip": "Constraction_DT\\Windows\\EntryWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-20T12:26:42.873Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ServicePage.xaml",
+              "DocumentMoniker": "D:\\constraction\\Constraction_DT\\Constraction_DT\\Pages\\ServicePage.xaml",
+              "RelativeDocumentMoniker": "Constraction_DT\\Pages\\ServicePage.xaml",
+              "ToolTip": "D:\\constraction\\Constraction_DT\\Constraction_DT\\Pages\\ServicePage.xaml",
+              "RelativeToolTip": "Constraction_DT\\Pages\\ServicePage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-19T06:23:52.663Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AboutPage.xaml",
+              "DocumentMoniker": "D:\\constraction\\Constraction_DT\\Constraction_DT\\Pages\\AboutPage.xaml",
+              "RelativeDocumentMoniker": "Constraction_DT\\Pages\\AboutPage.xaml",
+              "ToolTip": "D:\\constraction\\Constraction_DT\\Constraction_DT\\Pages\\AboutPage.xaml",
+              "RelativeToolTip": "Constraction_DT\\Pages\\AboutPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-19T06:21:36.647Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "D:\\constraction\\Constraction_DT\\Constraction_DT\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "Constraction_DT\\MainWindow.xaml",
+              "ToolTip": "D:\\constraction\\Constraction_DT\\Constraction_DT\\MainWindow.xaml",
+              "RelativeToolTip": "Constraction_DT\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-19T06:15:57.052Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "FloatingWindowState": {
+        "Id": "eb96d5d5-a639-4988-8939-f6a5c4dfd82a",
+        "Display": 0,
+        "X": 125,
+        "Y": 159,
+        "Width": 487,
+        "Height": 574,
+        "WindowState": 0
+      },
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EmployeeAdminWindow.xaml",
+              "DocumentMoniker": "D:\\constraction\\Constraction_DT\\Constraction_DT\\Windows\\EmployeeAdminWindow.xaml",
+              "RelativeDocumentMoniker": "Constraction_DT\\Windows\\EmployeeAdminWindow.xaml",
+              "ToolTip": "D:\\constraction\\Constraction_DT\\Constraction_DT\\Windows\\EmployeeAdminWindow.xaml",
+              "RelativeToolTip": "Constraction_DT\\Windows\\EmployeeAdminWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-20T13:05:59.54Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

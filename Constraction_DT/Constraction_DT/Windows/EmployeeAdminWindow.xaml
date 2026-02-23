@@ -1,0 +1,36 @@
+﻿<Window x:Class="Constraction_DT.Windows.EmployeeAdminWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Constraction_DT.Windows"
+        mc:Ignorable="d"
+        Title="EmployeeAdminWindow" Height="450" Width="800">
+    <Grid Background="LightCyan">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="4*"></RowDefinition>
+
+
+        </Grid.RowDefinitions>
+
+        <DataGrid Grid.Row="0" x:Name="DGEmpl" AutoGenerateColumns="False" ColumnWidth="*" IsReadOnly="False">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="ФИО" Binding="{Binding FullName}" ></DataGridTextColumn>
+                <DataGridTextColumn Header="Должность" Binding="{Binding Position}"></DataGridTextColumn>
+                <DataGridTextColumn Header="Начало работы"  Binding="{Binding HireDate}" ></DataGridTextColumn>
+                <DataGridTextColumn Header="Ставка" Binding="{Binding HourlyRate}"></DataGridTextColumn>
+                <DataGridTextColumn Header="Начало работы" Binding="{Binding WorkScheduleStart}"></DataGridTextColumn>
+                <DataGridTextColumn Header="Конец работы" Binding="{Binding WorkScheduleEnd}"></DataGridTextColumn>
+
+
+                <DataGridTemplateColumn>
+                    <DataGridTemplateColumn.CellTemplate>
+                        <DataTemplate>
+                            <Button x:Name="reduct" Content="reduct" Background="LightBlue" Click="reduct_Click"></Button>
+                        </DataTemplate>
+                    </DataGridTemplateColumn.CellTemplate>
+                </DataGridTemplateColumn>
+            </DataGrid.Columns>
+        </DataGrid>
+    </Grid>
+</Window>

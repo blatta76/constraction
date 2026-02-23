@@ -1,0 +1,28 @@
+﻿<Window x:Class="constraction.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:constraction"
+        mc:Ignorable="d"
+        Title="Mainwindow" Height="450" Width="800">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="2*" ></ColumnDefinition>
+            <ColumnDefinition Width="8*" ></ColumnDefinition>
+        </Grid.ColumnDefinitions>
+
+        <StackPanel>
+            <Label Content="Услуги"></Label>
+            <Label Content="Регистрация"></Label>
+            <Button x:Name="EnterBtn" Click="EnterBtn_Click">вход</Button>
+        </StackPanel>
+        <StackPanel Grid.Column="1">
+            <Label Content="О нас" FontSize="22"></Label>
+            <TextBlock Text="СтройГрад-Профи"></TextBlock>
+            <TextBlock TextWrapping="Wrap" Text="Компания основана в 2010 году группой инженеров-строителей с многолетним опытом работы на крупных объектах Москвы и области. Начинали с небольшой бригады из 5 человек, выполнявшей ремонт квартир. Сегодня у нас 80+ квалифицированных специалистов и портфолио из 200+ успешно сданных объектов — от частных домов до торговых центров."></TextBlock>
+
+
+        </StackPanel>
+    </Grid>
+</Window>
