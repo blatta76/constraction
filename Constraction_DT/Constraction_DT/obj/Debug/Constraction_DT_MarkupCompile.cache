@@ -4,17 +4,17 @@
 winexe
 C#
 .cs
-D:\constraction\Constraction_DT\Constraction_DT\obj\Debug\
+C:\Users\vf_71\OneDrive\Рабочий стол\zadanie\Новая папка\Constraction_DT\Constraction_DT\obj\Debug\
 Constraction_DT
 none
 false
 DEBUG;TRACE
-D:\constraction\Constraction_DT\Constraction_DT\App.xaml
-6-821257833
+C:\Users\vf_71\OneDrive\Рабочий стол\zadanie\Новая папка\Constraction_DT\Constraction_DT\App.xaml
+131972866623
 2-1223955081
-29-1330259209
-18703971945
-MainWindow.xaml;Pages\AboutPage.xaml;Pages\PageTest.xaml;Pages\ServicePage.xaml;Windows\AdminWindow.xaml;Windows\EntryWindow.xaml;
+36-226370681
+18780784339
+MainWindow.xaml;Pages\AboutPage.xaml;Pages\PageTest.xaml;Pages\ServicePage.xaml;Windows\AdminClientWindow.xaml;Windows\AdminWindow.xaml;Windows\ClientWindow.xaml;Windows\EmployeeAdminWindow.xaml;Windows\EmployeeWindow.xaml;Windows\EntryWindow.xaml;Windows\ProjectAdminWindow.xaml;Windows\ReductEmployeeWindow.xaml;Windows\ReductProjectWindow.xaml;
 
-False
+True
 

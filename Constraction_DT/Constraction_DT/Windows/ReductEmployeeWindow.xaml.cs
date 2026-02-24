@@ -1,6 +1,7 @@
 ﻿using Constraction_DT.Models;
 using System;
 using System.Collections.Generic;
+using System.Data.Entity;
 using System.Linq;
 using System.Runtime.Remoting.Contexts;
 using System.Text;
@@ -24,16 +25,18 @@ namespace Constraction_DT.Windows
 
         private ConstructionDBEntities _context;
         private Employees _employees;
-        public ReductEmployeeWindow()
+        public ReductEmployeeWindow(ConstructionDBEntities context, object o, EmployeeAdminWindow employeeAdminWindow)
         {
             InitializeComponent();
+
             _employees = (o as Button).DataContext as Employees;
             _context = context;
 
             DataContext = _employees;
         }
 
-        
+
+
 
         private void Button_Click(object sender, RoutedEventArgs e)
         {

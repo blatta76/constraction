@@ -6,7 +6,81 @@
         xmlns:local="clr-namespace:Constraction_DT.Windows"
         mc:Ignorable="d"
         Title="ClientWindow" Height="450" Width="800">
-    <Grid>
-        
-    </Grid>
-</Window>
+
+        <Grid Margin="20">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="*"/>
+            </Grid.RowDefinitions>
+
+            <!-- Заголовок -->
+            <TextBlock Grid.Row="0" Text="Оформление контракта" 
+                   FontSize="20" FontWeight="Bold" Margin="0,0,0,20"/>
+
+            <!-- Выбор объекта -->
+            <GroupBox Grid.Row="1" Header="Объект строительства" Margin="0,0,0,15">
+                <ComboBox x:Name="cmbObjects" 
+                      DisplayMemberPath="ObjectName"
+                      Height="30"
+                      Margin="5"/>
+            </GroupBox>
+
+            <!-- Детали контракта -->
+            <GroupBox Grid.Row="2" Header="Детали контракта" Margin="0,0,0,15">
+                <Grid Margin="5">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="*"/>
+                    </Grid.ColumnDefinitions>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                    </Grid.RowDefinitions>
+
+                    <StackPanel Grid.Row="0" Grid.Column="0" Margin="5">
+                        <TextBlock Text="Сумма контракта (₽):" FontWeight="Bold" Margin="0,0,0,5"/>
+                        <TextBox x:Name="txtAmount" Height="30"/>
+                    </StackPanel>
+
+                    <StackPanel Grid.Row="0" Grid.Column="1" Margin="5">
+                        <TextBlock Text="Аванс (₽):" FontWeight="Bold" Margin="0,0,0,5"/>
+                        <TextBox x:Name="txtAdvance" Height="30"/>
+                    </StackPanel>
+
+                    <StackPanel Grid.Row="1" Grid.Column="0" Margin="5">
+                        <TextBlock Text="Дата начала:" FontWeight="Bold" Margin="0,0,0,5"/>
+                        <DatePicker x:Name="dpStartDate" Height="30"/>
+                    </StackPanel>
+
+                    <StackPanel Grid.Row="1" Grid.Column="1" Margin="5">
+                        <TextBlock Text="Дата окончания:" FontWeight="Bold" Margin="0,0,0,5"/>
+                        <DatePicker x:Name="dpEndDate" Height="30"/>
+                    </StackPanel>
+
+                    <StackPanel Grid.Row="2" Grid.Column="0" Margin="5">
+                        <TextBlock Text="Тип контракта:" FontWeight="Bold" Margin="0,0,0,5"/>
+                        <ComboBox x:Name="cmbType" Height="30">
+                            <ComboBoxItem Content="Строительство под ключ"/>
+                            <ComboBoxItem Content="Ремонт"/>
+                            <ComboBoxItem Content="Проектирование"/>
+                            <ComboBoxItem Content="Реконструкция"/>
+                        </ComboBox>
+                    </StackPanel>
+                </Grid>
+            </GroupBox>
+
+            <!-- Кнопки -->
+            <StackPanel Grid.Row="4" Orientation="Horizontal" 
+                    HorizontalAlignment="Right" VerticalAlignment="Bottom">
+                <Button Content="Сохранить" Width="120" Height="35" Margin="0,0,10,0"
+                    Click="BtnSave_Click" Foreground="White"/>
+                <Button Content="Отмена" Width="120" Height="35"
+                    Click="BtnCancel_Click" Foreground="White"/>
+            </StackPanel>
+        </Grid>
+    </Window>

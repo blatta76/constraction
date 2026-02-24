@@ -40,6 +40,14 @@ namespace Constraction_DT.Windows {
     /// </summary>
     public partial class EmployeeWindow : System.Windows.Window, System.Windows.Markup.IComponentConnector {
         
+        
+        #line 55 "..\..\..\Windows\EmployeeWindow.xaml"
+        [System.Diagnostics.CodeAnalysis.SuppressMessageAttribute("Microsoft.Performance", "CA1823:AvoidUnusedPrivateFields")]
+        internal System.Windows.Controls.DataGrid dgTasks;
+        
+        #line default
+        #line hidden
+        
         private bool _contentLoaded;
         
         /// <summary>
@@ -68,6 +76,28 @@ namespace Constraction_DT.Windows {
         [System.Diagnostics.CodeAnalysis.SuppressMessageAttribute("Microsoft.Maintainability", "CA1502:AvoidExcessiveComplexity")]
         [System.Diagnostics.CodeAnalysis.SuppressMessageAttribute("Microsoft.Performance", "CA1800:DoNotCastUnnecessarily")]
         void System.Windows.Markup.IComponentConnector.Connect(int connectionId, object target) {
+            switch (connectionId)
+            {
+            case 1:
+            this.dgTasks = ((System.Windows.Controls.DataGrid)(target));
+            return;
+            case 2:
+            
+            #line 78 "..\..\..\Windows\EmployeeWindow.xaml"
+            ((System.Windows.Controls.Button)(target)).Click += new System.Windows.RoutedEventHandler(this.BtnRefresh_Click);
+            
+            #line default
+            #line hidden
+            return;
+            case 3:
+            
+            #line 79 "..\..\..\Windows\EmployeeWindow.xaml"
+            ((System.Windows.Controls.Button)(target)).Click += new System.Windows.RoutedEventHandler(this.BtnClose_Click);
+            
+            #line default
+            #line hidden
+            return;
+            }
             this._contentLoaded = true;
         }
     }

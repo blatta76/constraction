@@ -30,3 +30,23 @@ D:\constraction\Constraction_DT\Constraction_DT\obj\Debug\Pages\AboutPage.baml
 D:\constraction\Constraction_DT\Constraction_DT\obj\Debug\Pages\ServicePage.baml
 D:\constraction\Constraction_DT\Constraction_DT\obj\Debug\Pages\PageTest.g.cs
 D:\constraction\Constraction_DT\Constraction_DT\obj\Debug\Pages\PageTest.baml
+C:\Users\vf_71\OneDrive\Рабочий стол\zadanie\Новая папка\Constraction_DT\Constraction_DT\obj\Debug\Constraction_DT.csproj.AssemblyReference.cache
+C:\Users\vf_71\OneDrive\Рабочий стол\zadanie\Новая папка\Constraction_DT\Constraction_DT\obj\Debug\MainWindow.g.cs
+C:\Users\vf_71\OneDrive\Рабочий стол\zadanie\Новая папка\Constraction_DT\Constraction_DT\obj\Debug\Pages\AboutPage.g.cs
+C:\Users\vf_71\OneDrive\Рабочий стол\zadanie\Новая папка\Constraction_DT\Constraction_DT\obj\Debug\Pages\PageTest.g.cs
+C:\Users\vf_71\OneDrive\Рабочий стол\zadanie\Новая папка\Constraction_DT\Constraction_DT\obj\Debug\Pages\ServicePage.g.cs
+C:\Users\vf_71\OneDrive\Рабочий стол\zadanie\Новая папка\Constraction_DT\Constraction_DT\obj\Debug\Windows\AdminClientWindow.g.cs
+C:\Users\vf_71\OneDrive\Рабочий стол\zadanie\Новая папка\Constraction_DT\Constraction_DT\obj\Debug\Windows\AdminWindow.g.cs
+C:\Users\vf_71\OneDrive\Рабочий стол\zadanie\Новая папка\Constraction_DT\Constraction_DT\obj\Debug\Windows\ClientWindow.g.cs
+C:\Users\vf_71\OneDrive\Рабочий стол\zadanie\Новая папка\Constraction_DT\Constraction_DT\obj\Debug\Windows\EmployeeAdminWindow.g.cs
+C:\Users\vf_71\OneDrive\Рабочий стол\zadanie\Новая папка\Constraction_DT\Constraction_DT\obj\Debug\Windows\EmployeeWindow.g.cs
+C:\Users\vf_71\OneDrive\Рабочий стол\zadanie\Новая папка\Constraction_DT\Constraction_DT\obj\Debug\Windows\EntryWindow.g.cs
+C:\Users\vf_71\OneDrive\Рабочий стол\zadanie\Новая папка\Constraction_DT\Constraction_DT\obj\Debug\Windows\ProjectAdminWindow.g.cs
+C:\Users\vf_71\OneDrive\Рабочий стол\zadanie\Новая папка\Constraction_DT\Constraction_DT\obj\Debug\Windows\ReductEmployeeWindow.g.cs
+C:\Users\vf_71\OneDrive\Рабочий стол\zadanie\Новая папка\Constraction_DT\Constraction_DT\obj\Debug\Windows\ReductProjectWindow.g.cs
+C:\Users\vf_71\OneDrive\Рабочий стол\zadanie\Новая папка\Constraction_DT\Constraction_DT\obj\Debug\App.g.cs
+C:\Users\vf_71\OneDrive\Рабочий стол\zadanie\Новая папка\Constraction_DT\Constraction_DT\obj\Debug\Constraction_DT_Content.g.cs
+C:\Users\vf_71\OneDrive\Рабочий стол\zadanie\Новая папка\Constraction_DT\Constraction_DT\obj\Debug\Constraction_DT_MarkupCompile.cache
+C:\Users\vf_71\OneDrive\Рабочий стол\zadanie\Новая папка\Constraction_DT\Constraction_DT\obj\Debug\Constraction_DT_MarkupCompile.lref
+C:\Users\vf_71\OneDrive\Рабочий стол\zadanie\Новая папка\Constraction_DT\Constraction_DT\obj\Debug\Constraction_DT.exe
+C:\Users\vf_71\OneDrive\Рабочий стол\zadanie\Новая папка\Constraction_DT\Constraction_DT\obj\Debug\Constraction_DT.pdb
